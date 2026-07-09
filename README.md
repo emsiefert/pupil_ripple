@@ -6,6 +6,7 @@ Siefert, E.M. et al.
 now on biorxiv: https://www.biorxiv.org/content/10.64898/2026.06.26.734578v1
 
 The code is in R, and was written/executed using R Studio Version 2026.01.0+392. 
+Data may take a few seconds to load, with the pupil data taking the longest to load. Everything else should execute almost instantly.
 
 **sleep_ripple_plots_final_CLEAN.R**: creates main figures and runs mixed-effects models for sleep-ripple rate analyses.
 Data used:
