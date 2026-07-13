@@ -33,11 +33,11 @@ colnames(sleep_array) <- c(
   "time_N2",        # Stage N2 sleep time (minutes)
   "time_N3",        # Stage N3 (deep) sleep time (minutes)
   "time_sleep",     # Total sleep time (minutes)
-  "time_NREM",      # Total NREM sleep time (minutes)
-  "time_other",     # Other time (minutes)
+  "time_NREM",      # Total NREM sleep time (minutes; N2 and N3)
+  "time_other",     # Other time (minutes; Wake and REM)
   "frag_idx",       # Sleep fragmentation index
   "frag_2",         # Alternative fragmentation metric
-  "stage_conf"      # Sleep stage confidence score
+  "stage_conf"      # Sleep stage confidence score from YASA (before manual corrections)
 )
 
 # ============================================================================
