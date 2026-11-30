@@ -29,3 +29,13 @@ Data used:
 - *array_for_R_RR_50hz_sleep.csv* (main data)
 - *sub_elec_positions_allinfo_2025.csv* (electrode information)
 
+
+## License
+
+Copyright (C) 2026 Foster Lab, University of Pennsylvania
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, version 3 of the License. See [LICENSE](LICENSE) for the full text.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+**Additional term (GPL-3.0 Section 7(d)):** The names of the Foster Lab, the University of Pennsylvania, and the authors and contributors named in this repository may not be used to endorse or promote products or work derived from this software without specific prior written permission.
